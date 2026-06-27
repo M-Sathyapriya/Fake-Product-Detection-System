@@ -1,0 +1,7 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+dist/
+build/
+flask_ml_service/Reviews_labeled.csv

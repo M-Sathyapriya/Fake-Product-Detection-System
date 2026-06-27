@@ -1,0 +1,25 @@
+first you want to create an empty folder and open command prompt through the file path
+
+entre a command - git clone https://github.com/M-Sathyapriya/BloodLink.git
+entre a cmd - code .
+
+after visual studio code open in the terminal type
+
+git checkout your-branch-name
+
+once your branch name changed type npm i --force
+
+then run and check it
+
+
+<---  once your work done   --->
+
+push the code into git
+
+--> git add .
+--> git commit -m "your changes"
+--> git push origin "Your-branch"
+--> git checkout main
+--> git pull origin main
+--> git merge "your-branch"
+--> git push origin main

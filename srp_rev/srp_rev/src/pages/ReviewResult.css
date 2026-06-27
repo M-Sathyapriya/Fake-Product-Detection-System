@@ -1,0 +1,256 @@
+/* Add these styles to your existing ReviewResult.css */
+
+/* ML Analysis Section */
+.ml-analysis-section {
+  margin-top: 40px;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.analysis-title {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Summary Cards */
+.analysis-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.summary-card h4 {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.summary-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.summary-card.genuine .summary-value {
+  color: #28a745;
+}
+
+.summary-card.fake .summary-value {
+  color: #dc3545;
+}
+
+.summary-card.percentage .summary-value {
+  color: #ff9800;
+}
+
+/* Review List */
+.review-list {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.review-list h4 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.review-item {
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #ddd;
+  background: #f9f9f9;
+}
+
+.review-item.genuine {
+  border-left-color: #28a745;
+  background: #f8fff9;
+}
+
+.review-item.fake {
+  border-left-color: #dc3545;
+  background: #fff8f8;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-genuine {
+  background: #28a745;
+  color: white;
+}
+
+.badge-fake {
+  background: #dc3545;
+  color: white;
+}
+
+.confidence {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.review-text {
+  color: #333;
+  line-height: 1.5;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.more-reviews {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 15px;
+}
+
+/* Loading spinner for AnalyzePage */
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  text-align: center;
+  color: #666;
+  margin: 20px 0;
+}
+
+.sample-url-section {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.sample-text {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.sample-url {
+  display: inline-block;
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  color: #007bff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  user-select: all;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .analysis-summary {
+    grid-template-columns: 1fr;
+  }
+  
+  .review-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.review-container {
+
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.review-title {
+  font-size: 32px;
+  color: #1E3D58;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.review-card {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  background-color: #f0f4f8;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+  max-width: 250px;
+  border-radius: 12px;
+}
+
+.review-details {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+.rating-breakdown p {
+  margin: 4px 0;
+}
+
+.our-rating {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.safety-indicator.safe {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #d4edda;
+  color: #155724;
+  border-radius: 8px;
+  font-weight: bold;
+}
